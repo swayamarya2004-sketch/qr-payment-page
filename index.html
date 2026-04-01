@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Payment Confirmation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial;
+      padding-top: 100px;
+    }
+    button {
+      padding: 15px 30px;
+      font-size: 18px;
+      margin: 10px;
+      border: none;
+      border-radius: 8px;
+      color: white;
+    }
+    .yes { background-color: green; }
+    .no { background-color: red; }
+  </style>
+</head>
+<body>
+
+  <h2>Payment Done?</h2>
+
+  <button class="yes" onclick="confirmPayment(true)">Yes</button>
+  <button class="no" onclick="confirmPayment(false)">No</button>
+
+  <script>
+    function confirmPayment(status) {
+      if(status){
+        alert("Payment Successful ✅");
+      } else {
+        alert("Payment Failed ❌");
+      }
+    }
+  </script>
+
+</body>
+</html>
